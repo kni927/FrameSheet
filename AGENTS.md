@@ -176,8 +176,8 @@
   Code.
 - Only a skill that depends on Claude Code's own tools (session tools,
   `claude-code-remote`, `spawn_task`, computer use) lives in `.claude/skills/`
-  alone. The shared session skills from `kni927/repo-template` are of this
-  kind.
+  alone. The shared session skills, installed in `~/.claude/skills/` from
+  the owner's dotfiles repository, are of this kind.
 - Move a procedure that only some tasks need out of `AGENTS.md` and
   `CLAUDE.md` into a skill whose description says when to use it; keep the
   rules in the instruction files.
