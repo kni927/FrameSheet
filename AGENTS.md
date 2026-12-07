@@ -25,8 +25,10 @@
   task of their own.
 - Before an operation that needs the owner's approval, name it in chat and get the
   approval there, even when `TASK.md` already approves it.
-- Editing `AGENTS.md` or `CLAUDE.md` needs the owner's approval in chat naming the
-  file. If the edit is still refused, put the exact text in the report for the owner
+- Editing `AGENTS.md` or `CLAUDE.md` needs the owner's request in chat for that
+  change (the file need not be named); wording fixes that keep the meaning are
+  approved in advance (`~/.claude/sessions.md`, Approvals, Standing approvals).
+  If the edit is still refused, put the exact text in the report for the owner
   to apply.
 - Do not add unrelated features or refactor unrelated code unless explicitly instructed.
 - Build the project after implementation.
